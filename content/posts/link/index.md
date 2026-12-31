@@ -9,7 +9,7 @@ description: "「コヨミヤ」「Koyomiya」等の名義のアカウント類�
 ## Wiki
 * [Wikipedia](https://ja.wikipedia.org/wiki/利用者:コヨミヤ)
 * [Miraheze](https://meta.miraheze.org/wiki/User:Koyomiya5438)
-* [Enpedia](https://enpedia.rxy.jp/wiki/利用者:コヨミヤ)
+* [Enpedia](https://enpedia.org/wiki/利用者:コヨミヤ)
 
 ## SNS類
 * [X (旧Twiter)](https://twitter.com/koyomiyahouya)
